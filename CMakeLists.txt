@@ -11,7 +11,7 @@
 cmake_minimum_required(VERSION 3.24)
 project(swml_mod LANGUAGES C CXX)
 
-set(SWML_SDK_TAG "sdk-v5.0.1" CACHE STRING "SWML SDK release to download (a tag of github.com/kiVts/swml)")
+set(SWML_SDK_TAG "sdk-v5.1.0" CACHE STRING "SWML SDK release to download (a tag of github.com/kiVts/swml)")
 set(SWML_SDK_DIR "" CACHE PATH "A local SWML SDK folder (the sdk folder of kiVts/swml); empty: download SWML_SDK_TAG")
 
 # --- The mod's id, from mod.ini ---------------------------------------------------------------------------------------
